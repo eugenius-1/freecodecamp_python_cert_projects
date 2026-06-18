@@ -43,10 +43,10 @@ class Category:
         self.output = f'{self.name:*^30}\n'
         for item in self.ledger:
             self.output += f'{item["description"][:23]:<23}{item["amount"]:7.2f}\n'
-        return self.output + f'Total: {self.get_balance()}'
+        return self.output + f'Total: {self.get_balance()}\n'
 
 def create_spend_chart(categories):
-    pass
+    bar_chart = 'Percentage spent by category\n'
 
 
 food = Category('Food')
