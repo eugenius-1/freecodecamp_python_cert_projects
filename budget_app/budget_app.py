@@ -151,16 +151,13 @@ utilities.withdraw(120.50, 'electricity bill')
 utilities.withdraw(60, 'water bill')
 utilities.withdraw(85.99, 'internet service')
 
-# 3. Print all the created objects to view the formatted ledgers
+# Printing all the created objects to view the formatted ledgers
 print(education)
 print(travel)
 print(hobbies)
 print(healthcare)
 print(utilities)
 
-# 4. Add the created instances to the balance_sheet list
-# (Assuming balance_sheet was already defined in your code as a list)
 balance_sheet.extend([education, travel, hobbies, healthcare, utilities])
 
-# Optional: Print the updated spend chart to see how the new categories affect the graph
 print(create_spend_chart(balance_sheet))
